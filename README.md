@@ -5,6 +5,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0046-permutations](https://github.com/AkalyaM07/leetcode/tree/main/0046-permutations/) | Medium |
+| [0137-single-number-ii](https://github.com/AkalyaM07/leetcode/tree/main/0137-single-number-ii/) | Medium |
 | [0139-word-break](https://github.com/AkalyaM07/leetcode/tree/main/0139-word-break/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -39,4 +40,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0557-reverse-words-in-a-string-iii](https://github.com/AkalyaM07/leetcode/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0137-single-number-ii](https://github.com/AkalyaM07/leetcode/tree/main/0137-single-number-ii/) | Medium |
 <!---LeetCode Topics End-->
