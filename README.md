@@ -8,11 +8,13 @@
 | [0137-single-number-ii](https://github.com/AkalyaM07/leetcode/tree/main/0137-single-number-ii/) | Medium |
 | [0139-word-break](https://github.com/AkalyaM07/leetcode/tree/main/0139-word-break/) | Medium |
 | [0260-single-number-iii](https://github.com/AkalyaM07/leetcode/tree/main/0260-single-number-iii/) | Medium |
+| [0496-next-greater-element-i](https://github.com/AkalyaM07/leetcode/tree/main/0496-next-greater-element-i/) | Easy |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/AkalyaM07/leetcode/tree/main/3158-find-the-xor-of-numbers-which-appear-twice/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0139-word-break](https://github.com/AkalyaM07/leetcode/tree/main/0139-word-break/) | Medium |
+| [0496-next-greater-element-i](https://github.com/AkalyaM07/leetcode/tree/main/0496-next-greater-element-i/) | Easy |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/AkalyaM07/leetcode/tree/main/3158-find-the-xor-of-numbers-which-appear-twice/) | Easy |
 ## String
 | Problem Name | Difficulty |
@@ -49,4 +51,12 @@
 | [0137-single-number-ii](https://github.com/AkalyaM07/leetcode/tree/main/0137-single-number-ii/) | Medium |
 | [0260-single-number-iii](https://github.com/AkalyaM07/leetcode/tree/main/0260-single-number-iii/) | Medium |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/AkalyaM07/leetcode/tree/main/3158-find-the-xor-of-numbers-which-appear-twice/) | Easy |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0496-next-greater-element-i](https://github.com/AkalyaM07/leetcode/tree/main/0496-next-greater-element-i/) | Easy |
+## Monotonic Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0496-next-greater-element-i](https://github.com/AkalyaM07/leetcode/tree/main/0496-next-greater-element-i/) | Easy |
 <!---LeetCode Topics End-->
