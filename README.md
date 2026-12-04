@@ -31,6 +31,7 @@
 | ------- | ------- |
 | [0139-word-break](https://github.com/AkalyaM07/leetcode/tree/main/0139-word-break/) | Medium |
 | [0557-reverse-words-in-a-string-iii](https://github.com/AkalyaM07/leetcode/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
+| [0709-to-lower-case](https://github.com/AkalyaM07/leetcode/tree/main/0709-to-lower-case/) | Easy |
 | [2418-sort-the-people](https://github.com/AkalyaM07/leetcode/tree/main/2418-sort-the-people/) | Easy |
 | [2942-find-words-containing-character](https://github.com/AkalyaM07/leetcode/tree/main/2942-find-words-containing-character/) | Easy |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/AkalyaM07/leetcode/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
