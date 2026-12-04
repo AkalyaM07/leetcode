@@ -5,6 +5,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0046-permutations](https://github.com/AkalyaM07/leetcode/tree/main/0046-permutations/) | Medium |
+| [0078-subsets](https://github.com/AkalyaM07/leetcode/tree/main/0078-subsets/) | Medium |
 | [0137-single-number-ii](https://github.com/AkalyaM07/leetcode/tree/main/0137-single-number-ii/) | Medium |
 | [0139-word-break](https://github.com/AkalyaM07/leetcode/tree/main/0139-word-break/) | Medium |
 | [0260-single-number-iii](https://github.com/AkalyaM07/leetcode/tree/main/0260-single-number-iii/) | Medium |
@@ -42,6 +43,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0046-permutations](https://github.com/AkalyaM07/leetcode/tree/main/0046-permutations/) | Medium |
+| [0078-subsets](https://github.com/AkalyaM07/leetcode/tree/main/0078-subsets/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -50,6 +52,7 @@
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0078-subsets](https://github.com/AkalyaM07/leetcode/tree/main/0078-subsets/) | Medium |
 | [0137-single-number-ii](https://github.com/AkalyaM07/leetcode/tree/main/0137-single-number-ii/) | Medium |
 | [0260-single-number-iii](https://github.com/AkalyaM07/leetcode/tree/main/0260-single-number-iii/) | Medium |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/AkalyaM07/leetcode/tree/main/3158-find-the-xor-of-numbers-which-appear-twice/) | Easy |
