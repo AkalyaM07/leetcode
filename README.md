@@ -109,6 +109,7 @@
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/AkalyaM07/leetcode/tree/main/3190-find-minimum-operations-to-make-all-elements-divisible-by-three/) | Easy |
 | [3280-convert-date-to-binary](https://github.com/AkalyaM07/leetcode/tree/main/3280-convert-date-to-binary/) | Easy |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/AkalyaM07/leetcode/tree/main/3512-minimum-operations-to-make-array-sum-divisible-by-k/) | Easy |
+| [3516-find-closest-person](https://github.com/AkalyaM07/leetcode/tree/main/3516-find-closest-person/) | Easy |
 | [3895-count-digit-appearances](https://github.com/AkalyaM07/leetcode/tree/main/3895-count-digit-appearances/) | Medium |
 | [3945-digit-frequency-score](https://github.com/AkalyaM07/leetcode/tree/main/3945-digit-frequency-score/) | Easy |
 ## Sorting
