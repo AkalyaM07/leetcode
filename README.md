@@ -12,6 +12,7 @@
 | [0496-next-greater-element-i](https://github.com/AkalyaM07/leetcode/tree/main/0496-next-greater-element-i/) | Easy |
 | [0931-minimum-falling-path-sum](https://github.com/AkalyaM07/leetcode/tree/main/0931-minimum-falling-path-sum/) | Medium |
 | [1289-minimum-falling-path-sum-ii](https://github.com/AkalyaM07/leetcode/tree/main/1289-minimum-falling-path-sum-ii/) | Hard |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/AkalyaM07/leetcode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [2418-sort-the-people](https://github.com/AkalyaM07/leetcode/tree/main/2418-sort-the-people/) | Easy |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/AkalyaM07/leetcode/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
 | [2942-find-words-containing-character](https://github.com/AkalyaM07/leetcode/tree/main/2942-find-words-containing-character/) | Easy |
@@ -59,6 +60,7 @@
 | ------- | ------- |
 | [0046-permutations](https://github.com/AkalyaM07/leetcode/tree/main/0046-permutations/) | Medium |
 | [0078-subsets](https://github.com/AkalyaM07/leetcode/tree/main/0078-subsets/) | Medium |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/AkalyaM07/leetcode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -70,6 +72,7 @@
 | [0078-subsets](https://github.com/AkalyaM07/leetcode/tree/main/0078-subsets/) | Medium |
 | [0137-single-number-ii](https://github.com/AkalyaM07/leetcode/tree/main/0137-single-number-ii/) | Medium |
 | [0260-single-number-iii](https://github.com/AkalyaM07/leetcode/tree/main/0260-single-number-iii/) | Medium |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/AkalyaM07/leetcode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/AkalyaM07/leetcode/tree/main/3158-find-the-xor-of-numbers-which-appear-twice/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
@@ -95,10 +98,19 @@
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/AkalyaM07/leetcode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/AkalyaM07/leetcode/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
 | [3895-count-digit-appearances](https://github.com/AkalyaM07/leetcode/tree/main/3895-count-digit-appearances/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2418-sort-the-people](https://github.com/AkalyaM07/leetcode/tree/main/2418-sort-the-people/) | Easy |
+## Combinatorics
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/AkalyaM07/leetcode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
+## Enumeration
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/AkalyaM07/leetcode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 <!---LeetCode Topics End-->
