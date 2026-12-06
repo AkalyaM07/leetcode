@@ -72,6 +72,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0557-reverse-words-in-a-string-iii](https://github.com/AkalyaM07/leetcode/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
+| [2396-strictly-palindromic-number](https://github.com/AkalyaM07/leetcode/tree/main/2396-strictly-palindromic-number/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/AkalyaM07/leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -109,6 +110,7 @@
 | ------- | ------- |
 | [1512-number-of-good-pairs](https://github.com/AkalyaM07/leetcode/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/AkalyaM07/leetcode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
+| [2396-strictly-palindromic-number](https://github.com/AkalyaM07/leetcode/tree/main/2396-strictly-palindromic-number/) | Medium |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/AkalyaM07/leetcode/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
 | [2769-find-the-maximum-achievable-number](https://github.com/AkalyaM07/leetcode/tree/main/2769-find-the-maximum-achievable-number/) | Easy |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/AkalyaM07/leetcode/tree/main/2894-divisible-and-non-divisible-sums-difference/) | Easy |
@@ -130,4 +132,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/AkalyaM07/leetcode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2396-strictly-palindromic-number](https://github.com/AkalyaM07/leetcode/tree/main/2396-strictly-palindromic-number/) | Medium |
 <!---LeetCode Topics End-->
