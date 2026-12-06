@@ -10,6 +10,7 @@
 | [0139-word-break](https://github.com/AkalyaM07/leetcode/tree/main/0139-word-break/) | Medium |
 | [0260-single-number-iii](https://github.com/AkalyaM07/leetcode/tree/main/0260-single-number-iii/) | Medium |
 | [0496-next-greater-element-i](https://github.com/AkalyaM07/leetcode/tree/main/0496-next-greater-element-i/) | Easy |
+| [0540-single-element-in-a-sorted-array](https://github.com/AkalyaM07/leetcode/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 | [0931-minimum-falling-path-sum](https://github.com/AkalyaM07/leetcode/tree/main/0931-minimum-falling-path-sum/) | Medium |
 | [1289-minimum-falling-path-sum-ii](https://github.com/AkalyaM07/leetcode/tree/main/1289-minimum-falling-path-sum-ii/) | Hard |
 | [1512-number-of-good-pairs](https://github.com/AkalyaM07/leetcode/tree/main/1512-number-of-good-pairs/) | Easy |
@@ -136,4 +137,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2396-strictly-palindromic-number](https://github.com/AkalyaM07/leetcode/tree/main/2396-strictly-palindromic-number/) | Medium |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0540-single-element-in-a-sorted-array](https://github.com/AkalyaM07/leetcode/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 <!---LeetCode Topics End-->
