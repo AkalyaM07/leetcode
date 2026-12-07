@@ -26,6 +26,7 @@
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/AkalyaM07/leetcode/tree/main/3300-minimum-element-after-replacement-with-digit-sum/) | Easy |
 | [3467-transform-array-by-parity](https://github.com/AkalyaM07/leetcode/tree/main/3467-transform-array-by-parity/) | Easy |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/AkalyaM07/leetcode/tree/main/3512-minimum-operations-to-make-array-sum-divisible-by-k/) | Easy |
+| [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/AkalyaM07/leetcode/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3895-count-digit-appearances](https://github.com/AkalyaM07/leetcode/tree/main/3895-count-digit-appearances/) | Medium |
 | [3925-concatenate-array-with-reverse](https://github.com/AkalyaM07/leetcode/tree/main/3925-concatenate-array-with-reverse/) | Easy |
 ## Hash Table
@@ -131,6 +132,7 @@
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/AkalyaM07/leetcode/tree/main/3300-minimum-element-after-replacement-with-digit-sum/) | Easy |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/AkalyaM07/leetcode/tree/main/3512-minimum-operations-to-make-array-sum-divisible-by-k/) | Easy |
 | [3516-find-closest-person](https://github.com/AkalyaM07/leetcode/tree/main/3516-find-closest-person/) | Easy |
+| [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/AkalyaM07/leetcode/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3895-count-digit-appearances](https://github.com/AkalyaM07/leetcode/tree/main/3895-count-digit-appearances/) | Medium |
 | [3945-digit-frequency-score](https://github.com/AkalyaM07/leetcode/tree/main/3945-digit-frequency-score/) | Easy |
 ## Sorting
