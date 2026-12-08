@@ -9,6 +9,7 @@
 | [0137-single-number-ii](https://github.com/AkalyaM07/leetcode/tree/main/0137-single-number-ii/) | Medium |
 | [0139-word-break](https://github.com/AkalyaM07/leetcode/tree/main/0139-word-break/) | Medium |
 | [0260-single-number-iii](https://github.com/AkalyaM07/leetcode/tree/main/0260-single-number-iii/) | Medium |
+| [0287-find-the-duplicate-number](https://github.com/AkalyaM07/leetcode/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0442-find-all-duplicates-in-an-array](https://github.com/AkalyaM07/leetcode/tree/main/0442-find-all-duplicates-in-an-array/) | Medium |
 | [0496-next-greater-element-i](https://github.com/AkalyaM07/leetcode/tree/main/0496-next-greater-element-i/) | Easy |
 | [0540-single-element-in-a-sorted-array](https://github.com/AkalyaM07/leetcode/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
@@ -87,6 +88,7 @@
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0287-find-the-duplicate-number](https://github.com/AkalyaM07/leetcode/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0557-reverse-words-in-a-string-iii](https://github.com/AkalyaM07/leetcode/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
 | [0905-sort-array-by-parity](https://github.com/AkalyaM07/leetcode/tree/main/0905-sort-array-by-parity/) | Easy |
 | [2161-partition-array-according-to-given-pivot](https://github.com/AkalyaM07/leetcode/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
@@ -99,6 +101,7 @@
 | [0078-subsets](https://github.com/AkalyaM07/leetcode/tree/main/0078-subsets/) | Medium |
 | [0137-single-number-ii](https://github.com/AkalyaM07/leetcode/tree/main/0137-single-number-ii/) | Medium |
 | [0260-single-number-iii](https://github.com/AkalyaM07/leetcode/tree/main/0260-single-number-iii/) | Medium |
+| [0287-find-the-duplicate-number](https://github.com/AkalyaM07/leetcode/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/AkalyaM07/leetcode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/AkalyaM07/leetcode/tree/main/3158-find-the-xor-of-numbers-which-appear-twice/) | Easy |
 ## Stack
@@ -174,6 +177,7 @@
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0287-find-the-duplicate-number](https://github.com/AkalyaM07/leetcode/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0540-single-element-in-a-sorted-array](https://github.com/AkalyaM07/leetcode/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/AkalyaM07/leetcode/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 ## Tree
@@ -184,4 +188,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2236-root-equals-sum-of-children](https://github.com/AkalyaM07/leetcode/tree/main/2236-root-equals-sum-of-children/) | Easy |
+## Pigeonhole Principle
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0287-find-the-duplicate-number](https://github.com/AkalyaM07/leetcode/tree/main/0287-find-the-duplicate-number/) | Medium |
+## Floyd's Cycle Finding Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0287-find-the-duplicate-number](https://github.com/AkalyaM07/leetcode/tree/main/0287-find-the-duplicate-number/) | Medium |
 <!---LeetCode Topics End-->
