@@ -120,6 +120,7 @@
 | [2180-count-integers-with-even-digit-sum](https://github.com/AkalyaM07/leetcode/tree/main/2180-count-integers-with-even-digit-sum/) | Easy |
 | [3894-traffic-signal-color](https://github.com/AkalyaM07/leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 | [3925-concatenate-array-with-reverse](https://github.com/AkalyaM07/leetcode/tree/main/3925-concatenate-array-with-reverse/) | Easy |
+| [3959-check-good-integer](https://github.com/AkalyaM07/leetcode/tree/main/3959-check-good-integer/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -146,6 +147,7 @@
 | [3894-traffic-signal-color](https://github.com/AkalyaM07/leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 | [3895-count-digit-appearances](https://github.com/AkalyaM07/leetcode/tree/main/3895-count-digit-appearances/) | Medium |
 | [3945-digit-frequency-score](https://github.com/AkalyaM07/leetcode/tree/main/3945-digit-frequency-score/) | Easy |
+| [3959-check-good-integer](https://github.com/AkalyaM07/leetcode/tree/main/3959-check-good-integer/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
