@@ -1,15 +1,13 @@
 class Solution:
     def canAliceWin(self, nums: List[int]) -> bool:
-        c=[]
-        d=[]
+        c=0
+        d=0
         for i in nums:
             if i<10:
-                c.append(i)
+                c+=i
             else:
-                d.append(i)
-        a=sum(c)
-        b=sum(d)
-        if a==b:
+                d+=i
+        if c==d:
             return False
         else:
             return True
