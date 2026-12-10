@@ -24,6 +24,7 @@
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/AkalyaM07/leetcode/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/AkalyaM07/leetcode/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2161-partition-array-according-to-given-pivot](https://github.com/AkalyaM07/leetcode/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/AkalyaM07/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2418-sort-the-people](https://github.com/AkalyaM07/leetcode/tree/main/2418-sort-the-people/) | Easy |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/AkalyaM07/leetcode/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/AkalyaM07/leetcode/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
@@ -49,6 +50,7 @@
 | [0442-find-all-duplicates-in-an-array](https://github.com/AkalyaM07/leetcode/tree/main/0442-find-all-duplicates-in-an-array/) | Medium |
 | [0496-next-greater-element-i](https://github.com/AkalyaM07/leetcode/tree/main/0496-next-greater-element-i/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/AkalyaM07/leetcode/tree/main/1512-number-of-good-pairs/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/AkalyaM07/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2418-sort-the-people](https://github.com/AkalyaM07/leetcode/tree/main/2418-sort-the-people/) | Easy |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/AkalyaM07/leetcode/tree/main/3158-find-the-xor-of-numbers-which-appear-twice/) | Easy |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/AkalyaM07/leetcode/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
@@ -133,6 +135,7 @@
 | [2149-rearrange-array-elements-by-sign](https://github.com/AkalyaM07/leetcode/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2161-partition-array-according-to-given-pivot](https://github.com/AkalyaM07/leetcode/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [2180-count-integers-with-even-digit-sum](https://github.com/AkalyaM07/leetcode/tree/main/2180-count-integers-with-even-digit-sum/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/AkalyaM07/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2974-minimum-number-game](https://github.com/AkalyaM07/leetcode/tree/main/2974-minimum-number-game/) | Easy |
 | [3894-traffic-signal-color](https://github.com/AkalyaM07/leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 | [3925-concatenate-array-with-reverse](https://github.com/AkalyaM07/leetcode/tree/main/3925-concatenate-array-with-reverse/) | Easy |
