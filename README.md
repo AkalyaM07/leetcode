@@ -72,6 +72,7 @@
 | [0657-robot-return-to-origin](https://github.com/AkalyaM07/leetcode/tree/main/0657-robot-return-to-origin/) | Easy |
 | [0709-to-lower-case](https://github.com/AkalyaM07/leetcode/tree/main/0709-to-lower-case/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/AkalyaM07/leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
+| [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/AkalyaM07/leetcode/tree/main/2042-check-if-numbers-are-ascending-in-a-sentence/) | Easy |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/AkalyaM07/leetcode/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 | [2418-sort-the-people](https://github.com/AkalyaM07/leetcode/tree/main/2418-sort-the-people/) | Easy |
 | [2942-find-words-containing-character](https://github.com/AkalyaM07/leetcode/tree/main/2942-find-words-containing-character/) | Easy |
