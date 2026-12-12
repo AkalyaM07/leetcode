@@ -192,6 +192,7 @@
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/AkalyaM07/leetcode/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3894-traffic-signal-color](https://github.com/AkalyaM07/leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 | [3895-count-digit-appearances](https://github.com/AkalyaM07/leetcode/tree/main/3895-count-digit-appearances/) | Medium |
+| [3908-valid-digit-number](https://github.com/AkalyaM07/leetcode/tree/main/3908-valid-digit-number/) | Easy |
 | [3945-digit-frequency-score](https://github.com/AkalyaM07/leetcode/tree/main/3945-digit-frequency-score/) | Easy |
 | [3959-check-good-integer](https://github.com/AkalyaM07/leetcode/tree/main/3959-check-good-integer/) | Easy |
 ## Sorting
