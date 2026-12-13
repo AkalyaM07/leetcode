@@ -148,6 +148,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0657-robot-return-to-origin](https://github.com/AkalyaM07/leetcode/tree/main/0657-robot-return-to-origin/) | Easy |
+| [1688-count-of-matches-in-tournament](https://github.com/AkalyaM07/leetcode/tree/main/1688-count-of-matches-in-tournament/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/AkalyaM07/leetcode/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2161-partition-array-according-to-given-pivot](https://github.com/AkalyaM07/leetcode/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [2180-count-integers-with-even-digit-sum](https://github.com/AkalyaM07/leetcode/tree/main/2180-count-integers-with-even-digit-sum/) | Easy |
@@ -173,6 +174,7 @@
 | [0728-self-dividing-numbers](https://github.com/AkalyaM07/leetcode/tree/main/0728-self-dividing-numbers/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/AkalyaM07/leetcode/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/AkalyaM07/leetcode/tree/main/1588-sum-of-all-odd-length-subarrays/) | Easy |
+| [1688-count-of-matches-in-tournament](https://github.com/AkalyaM07/leetcode/tree/main/1688-count-of-matches-in-tournament/) | Easy |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/AkalyaM07/leetcode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/AkalyaM07/leetcode/tree/main/2160-minimum-sum-of-four-digit-number-after-splitting-digits/) | Easy |
 | [2180-count-integers-with-even-digit-sum](https://github.com/AkalyaM07/leetcode/tree/main/2180-count-integers-with-even-digit-sum/) | Easy |
