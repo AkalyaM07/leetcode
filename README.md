@@ -38,6 +38,7 @@
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/AkalyaM07/leetcode/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 | [2942-find-words-containing-character](https://github.com/AkalyaM07/leetcode/tree/main/2942-find-words-containing-character/) | Easy |
 | [2974-minimum-number-game](https://github.com/AkalyaM07/leetcode/tree/main/2974-minimum-number-game/) | Easy |
+| [3079-find-the-sum-of-encrypted-integers](https://github.com/AkalyaM07/leetcode/tree/main/3079-find-the-sum-of-encrypted-integers/) | Easy |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/AkalyaM07/leetcode/tree/main/3158-find-the-xor-of-numbers-which-appear-twice/) | Easy |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/AkalyaM07/leetcode/tree/main/3190-find-minimum-operations-to-make-all-elements-divisible-by-three/) | Easy |
 | [3232-find-if-digit-game-can-be-won](https://github.com/AkalyaM07/leetcode/tree/main/3232-find-if-digit-game-can-be-won/) | Easy |
@@ -194,6 +195,7 @@
 | [2652-sum-multiples](https://github.com/AkalyaM07/leetcode/tree/main/2652-sum-multiples/) | Easy |
 | [2769-find-the-maximum-achievable-number](https://github.com/AkalyaM07/leetcode/tree/main/2769-find-the-maximum-achievable-number/) | Easy |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/AkalyaM07/leetcode/tree/main/2894-divisible-and-non-divisible-sums-difference/) | Easy |
+| [3079-find-the-sum-of-encrypted-integers](https://github.com/AkalyaM07/leetcode/tree/main/3079-find-the-sum-of-encrypted-integers/) | Easy |
 | [3099-harshad-number](https://github.com/AkalyaM07/leetcode/tree/main/3099-harshad-number/) | Easy |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/AkalyaM07/leetcode/tree/main/3190-find-minimum-operations-to-make-all-elements-divisible-by-three/) | Easy |
 | [3232-find-if-digit-game-can-be-won](https://github.com/AkalyaM07/leetcode/tree/main/3232-find-if-digit-game-can-be-won/) | Easy |
