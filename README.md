@@ -98,6 +98,7 @@
 | [3280-convert-date-to-binary](https://github.com/AkalyaM07/leetcode/tree/main/3280-convert-date-to-binary/) | Easy |
 | [3340-check-balanced-string](https://github.com/AkalyaM07/leetcode/tree/main/3340-check-balanced-string/) | Easy |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/AkalyaM07/leetcode/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
+| [3582-generate-tag-for-video-caption](https://github.com/AkalyaM07/leetcode/tree/main/3582-generate-tag-for-video-caption/) | Easy |
 | [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/AkalyaM07/leetcode/tree/main/3750-minimum-number-of-flips-to-reverse-binary-string/) | Easy |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/AkalyaM07/leetcode/tree/main/3760-maximum-substrings-with-distinct-start/) | Medium |
 | [3794-reverse-string-prefix](https://github.com/AkalyaM07/leetcode/tree/main/3794-reverse-string-prefix/) | Easy |
@@ -177,6 +178,7 @@
 | [2180-count-integers-with-even-digit-sum](https://github.com/AkalyaM07/leetcode/tree/main/2180-count-integers-with-even-digit-sum/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/AkalyaM07/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2974-minimum-number-game](https://github.com/AkalyaM07/leetcode/tree/main/2974-minimum-number-game/) | Easy |
+| [3582-generate-tag-for-video-caption](https://github.com/AkalyaM07/leetcode/tree/main/3582-generate-tag-for-video-caption/) | Easy |
 | [3701-compute-alternating-sum](https://github.com/AkalyaM07/leetcode/tree/main/3701-compute-alternating-sum/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/AkalyaM07/leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3894-traffic-signal-color](https://github.com/AkalyaM07/leetcode/tree/main/3894-traffic-signal-color/) | Easy |
