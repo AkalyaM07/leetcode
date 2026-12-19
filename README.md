@@ -53,6 +53,7 @@
 | [3668-restore-finishing-order](https://github.com/AkalyaM07/leetcode/tree/main/3668-restore-finishing-order/) | Easy |
 | [3701-compute-alternating-sum](https://github.com/AkalyaM07/leetcode/tree/main/3701-compute-alternating-sum/) | Easy |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/AkalyaM07/leetcode/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
+| [3833-count-dominant-indices](https://github.com/AkalyaM07/leetcode/tree/main/3833-count-dominant-indices/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/AkalyaM07/leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3895-count-digit-appearances](https://github.com/AkalyaM07/leetcode/tree/main/3895-count-digit-appearances/) | Medium |
 | [3925-concatenate-array-with-reverse](https://github.com/AkalyaM07/leetcode/tree/main/3925-concatenate-array-with-reverse/) | Easy |
@@ -250,6 +251,7 @@
 | ------- | ------- |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/AkalyaM07/leetcode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [3345-smallest-divisible-digit-product-i](https://github.com/AkalyaM07/leetcode/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
+| [3833-count-dominant-indices](https://github.com/AkalyaM07/leetcode/tree/main/3833-count-dominant-indices/) | Easy |
 ## Brainteaser
 | Problem Name | Difficulty |
 | ------- | ------- |
