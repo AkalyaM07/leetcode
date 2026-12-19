@@ -89,6 +89,7 @@
 | [3210-find-the-encrypted-string](https://github.com/AkalyaM07/leetcode/tree/main/3210-find-the-encrypted-string/) | Easy |
 | [3280-convert-date-to-binary](https://github.com/AkalyaM07/leetcode/tree/main/3280-convert-date-to-binary/) | Easy |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/AkalyaM07/leetcode/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
+| [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/AkalyaM07/leetcode/tree/main/3750-minimum-number-of-flips-to-reverse-binary-string/) | Easy |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/AkalyaM07/leetcode/tree/main/3760-maximum-substrings-with-distinct-start/) | Medium |
 | [3794-reverse-string-prefix](https://github.com/AkalyaM07/leetcode/tree/main/3794-reverse-string-prefix/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/AkalyaM07/leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
@@ -127,6 +128,7 @@
 | [2161-partition-array-according-to-given-pivot](https://github.com/AkalyaM07/leetcode/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [2396-strictly-palindromic-number](https://github.com/AkalyaM07/leetcode/tree/main/2396-strictly-palindromic-number/) | Medium |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/AkalyaM07/leetcode/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
+| [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/AkalyaM07/leetcode/tree/main/3750-minimum-number-of-flips-to-reverse-binary-string/) | Easy |
 | [3794-reverse-string-prefix](https://github.com/AkalyaM07/leetcode/tree/main/3794-reverse-string-prefix/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/AkalyaM07/leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Bit Manipulation
@@ -141,6 +143,7 @@
 | [1863-sum-of-all-subset-xor-totals](https://github.com/AkalyaM07/leetcode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/AkalyaM07/leetcode/tree/main/3158-find-the-xor-of-numbers-which-appear-twice/) | Easy |
 | [3370-smallest-number-with-all-set-bits](https://github.com/AkalyaM07/leetcode/tree/main/3370-smallest-number-with-all-set-bits/) | Easy |
+| [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/AkalyaM07/leetcode/tree/main/3750-minimum-number-of-flips-to-reverse-binary-string/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -208,6 +211,7 @@
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/AkalyaM07/leetcode/tree/main/3512-minimum-operations-to-make-array-sum-divisible-by-k/) | Easy |
 | [3516-find-closest-person](https://github.com/AkalyaM07/leetcode/tree/main/3516-find-closest-person/) | Easy |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/AkalyaM07/leetcode/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
+| [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/AkalyaM07/leetcode/tree/main/3750-minimum-number-of-flips-to-reverse-binary-string/) | Easy |
 | [3894-traffic-signal-color](https://github.com/AkalyaM07/leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 | [3895-count-digit-appearances](https://github.com/AkalyaM07/leetcode/tree/main/3895-count-digit-appearances/) | Medium |
 | [3908-valid-digit-number](https://github.com/AkalyaM07/leetcode/tree/main/3908-valid-digit-number/) | Easy |
