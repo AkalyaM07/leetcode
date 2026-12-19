@@ -86,6 +86,7 @@
 | [2418-sort-the-people](https://github.com/AkalyaM07/leetcode/tree/main/2418-sort-the-people/) | Easy |
 | [2678-number-of-senior-citizens](https://github.com/AkalyaM07/leetcode/tree/main/2678-number-of-senior-citizens/) | Easy |
 | [2942-find-words-containing-character](https://github.com/AkalyaM07/leetcode/tree/main/2942-find-words-containing-character/) | Easy |
+| [3210-find-the-encrypted-string](https://github.com/AkalyaM07/leetcode/tree/main/3210-find-the-encrypted-string/) | Easy |
 | [3280-convert-date-to-binary](https://github.com/AkalyaM07/leetcode/tree/main/3280-convert-date-to-binary/) | Easy |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/AkalyaM07/leetcode/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/AkalyaM07/leetcode/tree/main/3760-maximum-substrings-with-distinct-start/) | Medium |
