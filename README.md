@@ -96,6 +96,7 @@
 | [0796-rotate-string](https://github.com/AkalyaM07/leetcode/tree/main/0796-rotate-string/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/AkalyaM07/leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/AkalyaM07/leetcode/tree/main/1844-replace-all-digits-with-characters/) | Easy |
+| [1880-check-if-word-equals-summation-of-two-words](https://github.com/AkalyaM07/leetcode/tree/main/1880-check-if-word-equals-summation-of-two-words/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AkalyaM07/leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/AkalyaM07/leetcode/tree/main/2042-check-if-numbers-are-ascending-in-a-sentence/) | Easy |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/AkalyaM07/leetcode/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
