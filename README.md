@@ -28,6 +28,7 @@
 | [1748-sum-of-unique-elements](https://github.com/AkalyaM07/leetcode/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/AkalyaM07/leetcode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AkalyaM07/leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2016-maximum-difference-between-increasing-elements](https://github.com/AkalyaM07/leetcode/tree/main/2016-maximum-difference-between-increasing-elements/) | Easy |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/AkalyaM07/leetcode/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/AkalyaM07/leetcode/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/AkalyaM07/leetcode/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
