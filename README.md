@@ -20,6 +20,7 @@
 | [0724-find-pivot-index](https://github.com/AkalyaM07/leetcode/tree/main/0724-find-pivot-index/) | Easy |
 | [0905-sort-array-by-parity](https://github.com/AkalyaM07/leetcode/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0931-minimum-falling-path-sum](https://github.com/AkalyaM07/leetcode/tree/main/0931-minimum-falling-path-sum/) | Medium |
+| [1207-unique-number-of-occurrences](https://github.com/AkalyaM07/leetcode/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [1289-minimum-falling-path-sum-ii](https://github.com/AkalyaM07/leetcode/tree/main/1289-minimum-falling-path-sum-ii/) | Hard |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/AkalyaM07/leetcode/tree/main/1431-kids-with-the-greatest-number-of-candies/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/AkalyaM07/leetcode/tree/main/1512-number-of-good-pairs/) | Easy |
@@ -68,6 +69,7 @@
 | [0347-top-k-frequent-elements](https://github.com/AkalyaM07/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0442-find-all-duplicates-in-an-array](https://github.com/AkalyaM07/leetcode/tree/main/0442-find-all-duplicates-in-an-array/) | Medium |
 | [0496-next-greater-element-i](https://github.com/AkalyaM07/leetcode/tree/main/0496-next-greater-element-i/) | Easy |
+| [1207-unique-number-of-occurrences](https://github.com/AkalyaM07/leetcode/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/AkalyaM07/leetcode/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/AkalyaM07/leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/AkalyaM07/leetcode/tree/main/1748-sum-of-unique-elements/) | Easy |
