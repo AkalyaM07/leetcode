@@ -44,6 +44,7 @@
 | [2733-neither-minimum-nor-maximum](https://github.com/AkalyaM07/leetcode/tree/main/2733-neither-minimum-nor-maximum/) | Easy |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/AkalyaM07/leetcode/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 | [2942-find-words-containing-character](https://github.com/AkalyaM07/leetcode/tree/main/2942-find-words-containing-character/) | Easy |
+| [2951-find-the-peaks](https://github.com/AkalyaM07/leetcode/tree/main/2951-find-the-peaks/) | Easy |
 | [2974-minimum-number-game](https://github.com/AkalyaM07/leetcode/tree/main/2974-minimum-number-game/) | Easy |
 | [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/AkalyaM07/leetcode/tree/main/3065-minimum-operations-to-exceed-threshold-value-i/) | Easy |
 | [3079-find-the-sum-of-encrypted-integers](https://github.com/AkalyaM07/leetcode/tree/main/3079-find-the-sum-of-encrypted-integers/) | Easy |
@@ -269,6 +270,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/AkalyaM07/leetcode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
+| [2951-find-the-peaks](https://github.com/AkalyaM07/leetcode/tree/main/2951-find-the-peaks/) | Easy |
 | [3345-smallest-divisible-digit-product-i](https://github.com/AkalyaM07/leetcode/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
 | [3833-count-dominant-indices](https://github.com/AkalyaM07/leetcode/tree/main/3833-count-dominant-indices/) | Easy |
 ## Brainteaser
