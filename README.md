@@ -84,6 +84,7 @@
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/AkalyaM07/leetcode/tree/main/3158-find-the-xor-of-numbers-which-appear-twice/) | Easy |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/AkalyaM07/leetcode/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/AkalyaM07/leetcode/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AkalyaM07/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3668-restore-finishing-order](https://github.com/AkalyaM07/leetcode/tree/main/3668-restore-finishing-order/) | Easy |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/AkalyaM07/leetcode/tree/main/3760-maximum-substrings-with-distinct-start/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/AkalyaM07/leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
@@ -114,6 +115,7 @@
 | [3280-convert-date-to-binary](https://github.com/AkalyaM07/leetcode/tree/main/3280-convert-date-to-binary/) | Easy |
 | [3340-check-balanced-string](https://github.com/AkalyaM07/leetcode/tree/main/3340-check-balanced-string/) | Easy |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/AkalyaM07/leetcode/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AkalyaM07/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3582-generate-tag-for-video-caption](https://github.com/AkalyaM07/leetcode/tree/main/3582-generate-tag-for-video-caption/) | Easy |
 | [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/AkalyaM07/leetcode/tree/main/3750-minimum-number-of-flips-to-reverse-binary-string/) | Easy |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/AkalyaM07/leetcode/tree/main/3760-maximum-substrings-with-distinct-start/) | Medium |
@@ -211,6 +213,7 @@
 | [2404-most-frequent-even-element](https://github.com/AkalyaM07/leetcode/tree/main/2404-most-frequent-even-element/) | Easy |
 | [3467-transform-array-by-parity](https://github.com/AkalyaM07/leetcode/tree/main/3467-transform-array-by-parity/) | Easy |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/AkalyaM07/leetcode/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AkalyaM07/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3866-first-unique-even-element](https://github.com/AkalyaM07/leetcode/tree/main/3866-first-unique-even-element/) | Easy |
 | [3978-unique-middle-element](https://github.com/AkalyaM07/leetcode/tree/main/3978-unique-middle-element/) | Easy |
 ## Math
@@ -262,6 +265,7 @@
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/AkalyaM07/leetcode/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 | [2974-minimum-number-game](https://github.com/AkalyaM07/leetcode/tree/main/2974-minimum-number-game/) | Easy |
 | [3467-transform-array-by-parity](https://github.com/AkalyaM07/leetcode/tree/main/3467-transform-array-by-parity/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AkalyaM07/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/AkalyaM07/leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Combinatorics
 | Problem Name | Difficulty |
@@ -328,6 +332,7 @@
 | ------- | ------- |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/AkalyaM07/leetcode/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/AkalyaM07/leetcode/tree/main/2160-minimum-sum-of-four-digit-number-after-splitting-digits/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AkalyaM07/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Counting Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
