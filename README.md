@@ -28,6 +28,7 @@
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/AkalyaM07/leetcode/tree/main/1588-sum-of-all-odd-length-subarrays/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/AkalyaM07/leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/AkalyaM07/leetcode/tree/main/1748-sum-of-unique-elements/) | Easy |
+| [1800-maximum-ascending-subarray-sum](https://github.com/AkalyaM07/leetcode/tree/main/1800-maximum-ascending-subarray-sum/) | Easy |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/AkalyaM07/leetcode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AkalyaM07/leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/AkalyaM07/leetcode/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
