@@ -29,6 +29,7 @@
 | [1748-sum-of-unique-elements](https://github.com/AkalyaM07/leetcode/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/AkalyaM07/leetcode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AkalyaM07/leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/AkalyaM07/leetcode/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/AkalyaM07/leetcode/tree/main/2016-maximum-difference-between-increasing-elements/) | Easy |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/AkalyaM07/leetcode/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
 | [2073-time-needed-to-buy-tickets](https://github.com/AkalyaM07/leetcode/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
@@ -80,6 +81,7 @@
 | [1684-count-the-number-of-consistent-strings](https://github.com/AkalyaM07/leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/AkalyaM07/leetcode/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [1796-second-largest-digit-in-a-string](https://github.com/AkalyaM07/leetcode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
+| [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/AkalyaM07/leetcode/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/AkalyaM07/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2404-most-frequent-even-element](https://github.com/AkalyaM07/leetcode/tree/main/2404-most-frequent-even-element/) | Easy |
 | [2418-sort-the-people](https://github.com/AkalyaM07/leetcode/tree/main/2418-sort-the-people/) | Easy |
@@ -217,6 +219,7 @@
 | [1512-number-of-good-pairs](https://github.com/AkalyaM07/leetcode/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/AkalyaM07/leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/AkalyaM07/leetcode/tree/main/1748-sum-of-unique-elements/) | Easy |
+| [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/AkalyaM07/leetcode/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
 | [2404-most-frequent-even-element](https://github.com/AkalyaM07/leetcode/tree/main/2404-most-frequent-even-element/) | Easy |
 | [3467-transform-array-by-parity](https://github.com/AkalyaM07/leetcode/tree/main/3467-transform-array-by-parity/) | Easy |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/AkalyaM07/leetcode/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
