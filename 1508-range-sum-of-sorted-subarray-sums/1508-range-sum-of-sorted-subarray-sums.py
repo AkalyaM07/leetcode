@@ -9,4 +9,4 @@ class Solution:
         d=0
         for i in range(left-1,right):
             d+=c[i]
-        return d% (10**9+7)
+        return d%(10**9+7)
