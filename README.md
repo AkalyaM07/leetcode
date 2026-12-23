@@ -46,6 +46,7 @@
 | [2404-most-frequent-even-element](https://github.com/AkalyaM07/leetcode/tree/main/2404-most-frequent-even-element/) | Easy |
 | [2418-sort-the-people](https://github.com/AkalyaM07/leetcode/tree/main/2418-sort-the-people/) | Easy |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/AkalyaM07/leetcode/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
+| [2496-maximum-value-of-a-string-in-an-array](https://github.com/AkalyaM07/leetcode/tree/main/2496-maximum-value-of-a-string-in-an-array/) | Easy |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/AkalyaM07/leetcode/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
 | [2678-number-of-senior-citizens](https://github.com/AkalyaM07/leetcode/tree/main/2678-number-of-senior-citizens/) | Easy |
 | [2733-neither-minimum-nor-maximum](https://github.com/AkalyaM07/leetcode/tree/main/2733-neither-minimum-nor-maximum/) | Easy |
@@ -122,6 +123,7 @@
 | [2185-counting-words-with-a-given-prefix](https://github.com/AkalyaM07/leetcode/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 | [2255-count-prefixes-of-a-given-string](https://github.com/AkalyaM07/leetcode/tree/main/2255-count-prefixes-of-a-given-string/) | Easy |
 | [2418-sort-the-people](https://github.com/AkalyaM07/leetcode/tree/main/2418-sort-the-people/) | Easy |
+| [2496-maximum-value-of-a-string-in-an-array](https://github.com/AkalyaM07/leetcode/tree/main/2496-maximum-value-of-a-string-in-an-array/) | Easy |
 | [2678-number-of-senior-citizens](https://github.com/AkalyaM07/leetcode/tree/main/2678-number-of-senior-citizens/) | Easy |
 | [2942-find-words-containing-character](https://github.com/AkalyaM07/leetcode/tree/main/2942-find-words-containing-character/) | Easy |
 | [3019-number-of-changing-keys](https://github.com/AkalyaM07/leetcode/tree/main/3019-number-of-changing-keys/) | Easy |
