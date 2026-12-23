@@ -54,6 +54,7 @@
 | [2942-find-words-containing-character](https://github.com/AkalyaM07/leetcode/tree/main/2942-find-words-containing-character/) | Easy |
 | [2951-find-the-peaks](https://github.com/AkalyaM07/leetcode/tree/main/2951-find-the-peaks/) | Easy |
 | [2974-minimum-number-game](https://github.com/AkalyaM07/leetcode/tree/main/2974-minimum-number-game/) | Easy |
+| [3005-count-elements-with-maximum-frequency](https://github.com/AkalyaM07/leetcode/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/AkalyaM07/leetcode/tree/main/3042-count-prefix-and-suffix-pairs-i/) | Easy |
 | [3046-split-the-array](https://github.com/AkalyaM07/leetcode/tree/main/3046-split-the-array/) | Easy |
 | [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/AkalyaM07/leetcode/tree/main/3065-minimum-operations-to-exceed-threshold-value-i/) | Easy |
@@ -93,6 +94,7 @@
 | [2404-most-frequent-even-element](https://github.com/AkalyaM07/leetcode/tree/main/2404-most-frequent-even-element/) | Easy |
 | [2418-sort-the-people](https://github.com/AkalyaM07/leetcode/tree/main/2418-sort-the-people/) | Easy |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/AkalyaM07/leetcode/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
+| [3005-count-elements-with-maximum-frequency](https://github.com/AkalyaM07/leetcode/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
 | [3046-split-the-array](https://github.com/AkalyaM07/leetcode/tree/main/3046-split-the-array/) | Easy |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/AkalyaM07/leetcode/tree/main/3158-find-the-xor-of-numbers-which-appear-twice/) | Easy |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/AkalyaM07/leetcode/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
@@ -236,6 +238,7 @@
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/AkalyaM07/leetcode/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
 | [2404-most-frequent-even-element](https://github.com/AkalyaM07/leetcode/tree/main/2404-most-frequent-even-element/) | Easy |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/AkalyaM07/leetcode/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
+| [3005-count-elements-with-maximum-frequency](https://github.com/AkalyaM07/leetcode/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
 | [3046-split-the-array](https://github.com/AkalyaM07/leetcode/tree/main/3046-split-the-array/) | Easy |
 | [3467-transform-array-by-parity](https://github.com/AkalyaM07/leetcode/tree/main/3467-transform-array-by-parity/) | Easy |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/AkalyaM07/leetcode/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
