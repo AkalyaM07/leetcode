@@ -42,6 +42,7 @@
 | [2149-rearrange-array-elements-by-sign](https://github.com/AkalyaM07/leetcode/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2161-partition-array-according-to-given-pivot](https://github.com/AkalyaM07/leetcode/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [2185-counting-words-with-a-given-prefix](https://github.com/AkalyaM07/leetcode/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
+| [2206-divide-array-into-equal-pairs](https://github.com/AkalyaM07/leetcode/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
 | [2255-count-prefixes-of-a-given-string](https://github.com/AkalyaM07/leetcode/tree/main/2255-count-prefixes-of-a-given-string/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/AkalyaM07/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2404-most-frequent-even-element](https://github.com/AkalyaM07/leetcode/tree/main/2404-most-frequent-even-element/) | Easy |
@@ -91,6 +92,7 @@
 | [1748-sum-of-unique-elements](https://github.com/AkalyaM07/leetcode/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [1796-second-largest-digit-in-a-string](https://github.com/AkalyaM07/leetcode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/AkalyaM07/leetcode/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
+| [2206-divide-array-into-equal-pairs](https://github.com/AkalyaM07/leetcode/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/AkalyaM07/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2404-most-frequent-even-element](https://github.com/AkalyaM07/leetcode/tree/main/2404-most-frequent-even-element/) | Easy |
 | [2418-sort-the-people](https://github.com/AkalyaM07/leetcode/tree/main/2418-sort-the-people/) | Easy |
@@ -194,6 +196,7 @@
 | [0476-number-complement](https://github.com/AkalyaM07/leetcode/tree/main/0476-number-complement/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/AkalyaM07/leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/AkalyaM07/leetcode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
+| [2206-divide-array-into-equal-pairs](https://github.com/AkalyaM07/leetcode/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/AkalyaM07/leetcode/tree/main/3158-find-the-xor-of-numbers-which-appear-twice/) | Easy |
 | [3370-smallest-number-with-all-set-bits](https://github.com/AkalyaM07/leetcode/tree/main/3370-smallest-number-with-all-set-bits/) | Easy |
 | [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/AkalyaM07/leetcode/tree/main/3750-minimum-number-of-flips-to-reverse-binary-string/) | Easy |
@@ -238,6 +241,7 @@
 | [1684-count-the-number-of-consistent-strings](https://github.com/AkalyaM07/leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/AkalyaM07/leetcode/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/AkalyaM07/leetcode/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
+| [2206-divide-array-into-equal-pairs](https://github.com/AkalyaM07/leetcode/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
 | [2404-most-frequent-even-element](https://github.com/AkalyaM07/leetcode/tree/main/2404-most-frequent-even-element/) | Easy |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/AkalyaM07/leetcode/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 | [3005-count-elements-with-maximum-frequency](https://github.com/AkalyaM07/leetcode/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
