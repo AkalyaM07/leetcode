@@ -25,6 +25,7 @@
 | [1207-unique-number-of-occurrences](https://github.com/AkalyaM07/leetcode/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [1289-minimum-falling-path-sum-ii](https://github.com/AkalyaM07/leetcode/tree/main/1289-minimum-falling-path-sum-ii/) | Hard |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/AkalyaM07/leetcode/tree/main/1431-kids-with-the-greatest-number-of-candies/) | Easy |
+| [1441-build-an-array-with-stack-operations](https://github.com/AkalyaM07/leetcode/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
 | [1508-range-sum-of-sorted-subarray-sums](https://github.com/AkalyaM07/leetcode/tree/main/1508-range-sum-of-sorted-subarray-sums/) | Medium |
 | [1512-number-of-good-pairs](https://github.com/AkalyaM07/leetcode/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/AkalyaM07/leetcode/tree/main/1588-sum-of-all-odd-length-subarrays/) | Easy |
@@ -208,6 +209,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0496-next-greater-element-i](https://github.com/AkalyaM07/leetcode/tree/main/0496-next-greater-element-i/) | Easy |
+| [1441-build-an-array-with-stack-operations](https://github.com/AkalyaM07/leetcode/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
 | [2104-sum-of-subarray-ranges](https://github.com/AkalyaM07/leetcode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
@@ -223,6 +225,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0657-robot-return-to-origin](https://github.com/AkalyaM07/leetcode/tree/main/0657-robot-return-to-origin/) | Easy |
+| [1441-build-an-array-with-stack-operations](https://github.com/AkalyaM07/leetcode/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
 | [1688-count-of-matches-in-tournament](https://github.com/AkalyaM07/leetcode/tree/main/1688-count-of-matches-in-tournament/) | Easy |
 | [2073-time-needed-to-buy-tickets](https://github.com/AkalyaM07/leetcode/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/AkalyaM07/leetcode/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
