@@ -250,6 +250,7 @@
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0319-bulb-switcher](https://github.com/AkalyaM07/leetcode/tree/main/0319-bulb-switcher/) | Medium |
 | [0728-self-dividing-numbers](https://github.com/AkalyaM07/leetcode/tree/main/0728-self-dividing-numbers/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/AkalyaM07/leetcode/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/AkalyaM07/leetcode/tree/main/1588-sum-of-all-odd-length-subarrays/) | Easy |
@@ -315,6 +316,7 @@
 ## Brainteaser
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0319-bulb-switcher](https://github.com/AkalyaM07/leetcode/tree/main/0319-bulb-switcher/) | Medium |
 | [2396-strictly-palindromic-number](https://github.com/AkalyaM07/leetcode/tree/main/2396-strictly-palindromic-number/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
