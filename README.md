@@ -20,6 +20,7 @@
 | [0724-find-pivot-index](https://github.com/AkalyaM07/leetcode/tree/main/0724-find-pivot-index/) | Easy |
 | [0896-monotonic-array](https://github.com/AkalyaM07/leetcode/tree/main/0896-monotonic-array/) | Easy |
 | [0905-sort-array-by-parity](https://github.com/AkalyaM07/leetcode/tree/main/0905-sort-array-by-parity/) | Easy |
+| [0922-sort-array-by-parity-ii](https://github.com/AkalyaM07/leetcode/tree/main/0922-sort-array-by-parity-ii/) | Easy |
 | [0931-minimum-falling-path-sum](https://github.com/AkalyaM07/leetcode/tree/main/0931-minimum-falling-path-sum/) | Medium |
 | [1207-unique-number-of-occurrences](https://github.com/AkalyaM07/leetcode/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [1289-minimum-falling-path-sum-ii](https://github.com/AkalyaM07/leetcode/tree/main/1289-minimum-falling-path-sum-ii/) | Hard |
@@ -172,6 +173,7 @@
 | [0287-find-the-duplicate-number](https://github.com/AkalyaM07/leetcode/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0557-reverse-words-in-a-string-iii](https://github.com/AkalyaM07/leetcode/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
 | [0905-sort-array-by-parity](https://github.com/AkalyaM07/leetcode/tree/main/0905-sort-array-by-parity/) | Easy |
+| [0922-sort-array-by-parity-ii](https://github.com/AkalyaM07/leetcode/tree/main/0922-sort-array-by-parity-ii/) | Easy |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/AkalyaM07/leetcode/tree/main/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/) | Easy |
 | [1508-range-sum-of-sorted-subarray-sums](https://github.com/AkalyaM07/leetcode/tree/main/1508-range-sum-of-sorted-subarray-sums/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AkalyaM07/leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
@@ -288,6 +290,7 @@
 | [0347-top-k-frequent-elements](https://github.com/AkalyaM07/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0442-find-all-duplicates-in-an-array](https://github.com/AkalyaM07/leetcode/tree/main/0442-find-all-duplicates-in-an-array/) | Medium |
 | [0905-sort-array-by-parity](https://github.com/AkalyaM07/leetcode/tree/main/0905-sort-array-by-parity/) | Easy |
+| [0922-sort-array-by-parity-ii](https://github.com/AkalyaM07/leetcode/tree/main/0922-sort-array-by-parity-ii/) | Easy |
 | [1508-range-sum-of-sorted-subarray-sums](https://github.com/AkalyaM07/leetcode/tree/main/1508-range-sum-of-sorted-subarray-sums/) | Medium |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/AkalyaM07/leetcode/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/AkalyaM07/leetcode/tree/main/2160-minimum-sum-of-four-digit-number-after-splitting-digits/) | Easy |
