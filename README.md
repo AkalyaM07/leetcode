@@ -211,6 +211,7 @@
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/AkalyaM07/leetcode/tree/main/3158-find-the-xor-of-numbers-which-appear-twice/) | Easy |
 | [3370-smallest-number-with-all-set-bits](https://github.com/AkalyaM07/leetcode/tree/main/3370-smallest-number-with-all-set-bits/) | Easy |
 | [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/AkalyaM07/leetcode/tree/main/3750-minimum-number-of-flips-to-reverse-binary-string/) | Easy |
+| [3827-count-monobit-integers](https://github.com/AkalyaM07/leetcode/tree/main/3827-count-monobit-integers/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -339,6 +340,7 @@
 | [1863-sum-of-all-subset-xor-totals](https://github.com/AkalyaM07/leetcode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [2951-find-the-peaks](https://github.com/AkalyaM07/leetcode/tree/main/2951-find-the-peaks/) | Easy |
 | [3345-smallest-divisible-digit-product-i](https://github.com/AkalyaM07/leetcode/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
+| [3827-count-monobit-integers](https://github.com/AkalyaM07/leetcode/tree/main/3827-count-monobit-integers/) | Easy |
 | [3833-count-dominant-indices](https://github.com/AkalyaM07/leetcode/tree/main/3833-count-dominant-indices/) | Easy |
 ## Brainteaser
 | Problem Name | Difficulty |
