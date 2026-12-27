@@ -140,6 +140,7 @@
 | [2418-sort-the-people](https://github.com/AkalyaM07/leetcode/tree/main/2418-sort-the-people/) | Easy |
 | [2496-maximum-value-of-a-string-in-an-array](https://github.com/AkalyaM07/leetcode/tree/main/2496-maximum-value-of-a-string-in-an-array/) | Easy |
 | [2678-number-of-senior-citizens](https://github.com/AkalyaM07/leetcode/tree/main/2678-number-of-senior-citizens/) | Easy |
+| [2710-remove-trailing-zeros-from-a-string](https://github.com/AkalyaM07/leetcode/tree/main/2710-remove-trailing-zeros-from-a-string/) | Easy |
 | [2942-find-words-containing-character](https://github.com/AkalyaM07/leetcode/tree/main/2942-find-words-containing-character/) | Easy |
 | [3019-number-of-changing-keys](https://github.com/AkalyaM07/leetcode/tree/main/3019-number-of-changing-keys/) | Easy |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/AkalyaM07/leetcode/tree/main/3042-count-prefix-and-suffix-pairs-i/) | Easy |
