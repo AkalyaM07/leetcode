@@ -75,6 +75,7 @@
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/AkalyaM07/leetcode/tree/main/3300-minimum-element-after-replacement-with-digit-sum/) | Easy |
 | [3467-transform-array-by-parity](https://github.com/AkalyaM07/leetcode/tree/main/3467-transform-array-by-parity/) | Easy |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/AkalyaM07/leetcode/tree/main/3512-minimum-operations-to-make-array-sum-divisible-by-k/) | Easy |
+| [3663-find-the-least-frequent-digit](https://github.com/AkalyaM07/leetcode/tree/main/3663-find-the-least-frequent-digit/) | Easy |
 | [3668-restore-finishing-order](https://github.com/AkalyaM07/leetcode/tree/main/3668-restore-finishing-order/) | Easy |
 | [3701-compute-alternating-sum](https://github.com/AkalyaM07/leetcode/tree/main/3701-compute-alternating-sum/) | Easy |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/AkalyaM07/leetcode/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
@@ -110,6 +111,7 @@
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/AkalyaM07/leetcode/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/AkalyaM07/leetcode/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AkalyaM07/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3663-find-the-least-frequent-digit](https://github.com/AkalyaM07/leetcode/tree/main/3663-find-the-least-frequent-digit/) | Easy |
 | [3668-restore-finishing-order](https://github.com/AkalyaM07/leetcode/tree/main/3668-restore-finishing-order/) | Easy |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/AkalyaM07/leetcode/tree/main/3760-maximum-substrings-with-distinct-start/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/AkalyaM07/leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
@@ -276,6 +278,7 @@
 | [3467-transform-array-by-parity](https://github.com/AkalyaM07/leetcode/tree/main/3467-transform-array-by-parity/) | Easy |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/AkalyaM07/leetcode/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AkalyaM07/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3663-find-the-least-frequent-digit](https://github.com/AkalyaM07/leetcode/tree/main/3663-find-the-least-frequent-digit/) | Easy |
 | [3866-first-unique-even-element](https://github.com/AkalyaM07/leetcode/tree/main/3866-first-unique-even-element/) | Easy |
 | [3978-unique-middle-element](https://github.com/AkalyaM07/leetcode/tree/main/3978-unique-middle-element/) | Easy |
 ## Math
@@ -308,6 +311,7 @@
 | [3492-maximum-containers-on-a-ship](https://github.com/AkalyaM07/leetcode/tree/main/3492-maximum-containers-on-a-ship/) | Easy |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/AkalyaM07/leetcode/tree/main/3512-minimum-operations-to-make-array-sum-divisible-by-k/) | Easy |
 | [3516-find-closest-person](https://github.com/AkalyaM07/leetcode/tree/main/3516-find-closest-person/) | Easy |
+| [3663-find-the-least-frequent-digit](https://github.com/AkalyaM07/leetcode/tree/main/3663-find-the-least-frequent-digit/) | Easy |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/AkalyaM07/leetcode/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/AkalyaM07/leetcode/tree/main/3750-minimum-number-of-flips-to-reverse-binary-string/) | Easy |
 | [3894-traffic-signal-color](https://github.com/AkalyaM07/leetcode/tree/main/3894-traffic-signal-color/) | Easy |
