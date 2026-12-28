@@ -129,6 +129,7 @@
 | [0709-to-lower-case](https://github.com/AkalyaM07/leetcode/tree/main/0709-to-lower-case/) | Easy |
 | [0796-rotate-string](https://github.com/AkalyaM07/leetcode/tree/main/0796-rotate-string/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/AkalyaM07/leetcode/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
+| [1221-split-a-string-in-balanced-strings](https://github.com/AkalyaM07/leetcode/tree/main/1221-split-a-string-in-balanced-strings/) | Easy |
 | [1422-maximum-score-after-splitting-a-string](https://github.com/AkalyaM07/leetcode/tree/main/1422-maximum-score-after-splitting-a-string/) | Easy |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/AkalyaM07/leetcode/tree/main/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/) | Easy |
 | [1544-make-the-string-great](https://github.com/AkalyaM07/leetcode/tree/main/1544-make-the-string-great/) | Easy |
@@ -267,6 +268,7 @@
 | ------- | ------- |
 | [0229-majority-element-ii](https://github.com/AkalyaM07/leetcode/tree/main/0229-majority-element-ii/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/AkalyaM07/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [1221-split-a-string-in-balanced-strings](https://github.com/AkalyaM07/leetcode/tree/main/1221-split-a-string-in-balanced-strings/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/AkalyaM07/leetcode/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/AkalyaM07/leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/AkalyaM07/leetcode/tree/main/1748-sum-of-unique-elements/) | Easy |
@@ -407,6 +409,7 @@
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1221-split-a-string-in-balanced-strings](https://github.com/AkalyaM07/leetcode/tree/main/1221-split-a-string-in-balanced-strings/) | Easy |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/AkalyaM07/leetcode/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/AkalyaM07/leetcode/tree/main/2160-minimum-sum-of-four-digit-number-after-splitting-digits/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AkalyaM07/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
