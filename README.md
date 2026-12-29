@@ -80,6 +80,7 @@
 | [3663-find-the-least-frequent-digit](https://github.com/AkalyaM07/leetcode/tree/main/3663-find-the-least-frequent-digit/) | Easy |
 | [3668-restore-finishing-order](https://github.com/AkalyaM07/leetcode/tree/main/3668-restore-finishing-order/) | Easy |
 | [3701-compute-alternating-sum](https://github.com/AkalyaM07/leetcode/tree/main/3701-compute-alternating-sum/) | Easy |
+| [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/AkalyaM07/leetcode/tree/main/3712-sum-of-elements-with-frequency-divisible-by-k/) | Easy |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/AkalyaM07/leetcode/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3745-maximize-expression-of-three-elements](https://github.com/AkalyaM07/leetcode/tree/main/3745-maximize-expression-of-three-elements/) | Easy |
 | [3833-count-dominant-indices](https://github.com/AkalyaM07/leetcode/tree/main/3833-count-dominant-indices/) | Easy |
@@ -118,6 +119,7 @@
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/AkalyaM07/leetcode/tree/main/3591-check-if-any-element-has-prime-frequency/) | Easy |
 | [3663-find-the-least-frequent-digit](https://github.com/AkalyaM07/leetcode/tree/main/3663-find-the-least-frequent-digit/) | Easy |
 | [3668-restore-finishing-order](https://github.com/AkalyaM07/leetcode/tree/main/3668-restore-finishing-order/) | Easy |
+| [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/AkalyaM07/leetcode/tree/main/3712-sum-of-elements-with-frequency-divisible-by-k/) | Easy |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/AkalyaM07/leetcode/tree/main/3760-maximum-substrings-with-distinct-start/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/AkalyaM07/leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3866-first-unique-even-element](https://github.com/AkalyaM07/leetcode/tree/main/3866-first-unique-even-element/) | Easy |
@@ -289,6 +291,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AkalyaM07/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/AkalyaM07/leetcode/tree/main/3591-check-if-any-element-has-prime-frequency/) | Easy |
 | [3663-find-the-least-frequent-digit](https://github.com/AkalyaM07/leetcode/tree/main/3663-find-the-least-frequent-digit/) | Easy |
+| [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/AkalyaM07/leetcode/tree/main/3712-sum-of-elements-with-frequency-divisible-by-k/) | Easy |
 | [3866-first-unique-even-element](https://github.com/AkalyaM07/leetcode/tree/main/3866-first-unique-even-element/) | Easy |
 | [3978-unique-middle-element](https://github.com/AkalyaM07/leetcode/tree/main/3978-unique-middle-element/) | Easy |
 ## Math
