@@ -67,6 +67,7 @@
 | [2974-minimum-number-game](https://github.com/AkalyaM07/leetcode/tree/main/2974-minimum-number-game/) | Easy |
 | [2980-check-if-bitwise-or-has-trailing-zeros](https://github.com/AkalyaM07/leetcode/tree/main/2980-check-if-bitwise-or-has-trailing-zeros/) | Easy |
 | [3005-count-elements-with-maximum-frequency](https://github.com/AkalyaM07/leetcode/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
+| [3028-ant-on-the-boundary](https://github.com/AkalyaM07/leetcode/tree/main/3028-ant-on-the-boundary/) | Easy |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/AkalyaM07/leetcode/tree/main/3042-count-prefix-and-suffix-pairs-i/) | Easy |
 | [3046-split-the-array](https://github.com/AkalyaM07/leetcode/tree/main/3046-split-the-array/) | Easy |
 | [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/AkalyaM07/leetcode/tree/main/3065-minimum-operations-to-exceed-threshold-value-i/) | Easy |
@@ -280,6 +281,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/AkalyaM07/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/AkalyaM07/leetcode/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2974-minimum-number-game](https://github.com/AkalyaM07/leetcode/tree/main/2974-minimum-number-game/) | Easy |
+| [3028-ant-on-the-boundary](https://github.com/AkalyaM07/leetcode/tree/main/3028-ant-on-the-boundary/) | Easy |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/AkalyaM07/leetcode/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
 | [3582-generate-tag-for-video-caption](https://github.com/AkalyaM07/leetcode/tree/main/3582-generate-tag-for-video-caption/) | Easy |
 | [3701-compute-alternating-sum](https://github.com/AkalyaM07/leetcode/tree/main/3701-compute-alternating-sum/) | Easy |
@@ -472,6 +474,7 @@
 | [1422-maximum-score-after-splitting-a-string](https://github.com/AkalyaM07/leetcode/tree/main/1422-maximum-score-after-splitting-a-string/) | Easy |
 | [1508-range-sum-of-sorted-subarray-sums](https://github.com/AkalyaM07/leetcode/tree/main/1508-range-sum-of-sorted-subarray-sums/) | Medium |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/AkalyaM07/leetcode/tree/main/1588-sum-of-all-odd-length-subarrays/) | Easy |
+| [3028-ant-on-the-boundary](https://github.com/AkalyaM07/leetcode/tree/main/3028-ant-on-the-boundary/) | Easy |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
