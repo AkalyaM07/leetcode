@@ -163,6 +163,7 @@
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/AkalyaM07/leetcode/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 | [2185-counting-words-with-a-given-prefix](https://github.com/AkalyaM07/leetcode/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 | [2255-count-prefixes-of-a-given-string](https://github.com/AkalyaM07/leetcode/tree/main/2255-count-prefixes-of-a-given-string/) | Easy |
+| [2278-percentage-of-letter-in-string](https://github.com/AkalyaM07/leetcode/tree/main/2278-percentage-of-letter-in-string/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/AkalyaM07/leetcode/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2418-sort-the-people](https://github.com/AkalyaM07/leetcode/tree/main/2418-sort-the-people/) | Easy |
 | [2496-maximum-value-of-a-string-in-an-array](https://github.com/AkalyaM07/leetcode/tree/main/2496-maximum-value-of-a-string-in-an-array/) | Easy |
