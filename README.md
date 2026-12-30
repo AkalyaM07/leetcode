@@ -99,6 +99,7 @@
 | [0347-top-k-frequent-elements](https://github.com/AkalyaM07/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0442-find-all-duplicates-in-an-array](https://github.com/AkalyaM07/leetcode/tree/main/0442-find-all-duplicates-in-an-array/) | Medium |
 | [0496-next-greater-element-i](https://github.com/AkalyaM07/leetcode/tree/main/0496-next-greater-element-i/) | Easy |
+| [0884-uncommon-words-from-two-sentences](https://github.com/AkalyaM07/leetcode/tree/main/0884-uncommon-words-from-two-sentences/) | Easy |
 | [1207-unique-number-of-occurrences](https://github.com/AkalyaM07/leetcode/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/AkalyaM07/leetcode/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/AkalyaM07/leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
@@ -137,6 +138,7 @@
 | [0657-robot-return-to-origin](https://github.com/AkalyaM07/leetcode/tree/main/0657-robot-return-to-origin/) | Easy |
 | [0709-to-lower-case](https://github.com/AkalyaM07/leetcode/tree/main/0709-to-lower-case/) | Easy |
 | [0796-rotate-string](https://github.com/AkalyaM07/leetcode/tree/main/0796-rotate-string/) | Easy |
+| [0884-uncommon-words-from-two-sentences](https://github.com/AkalyaM07/leetcode/tree/main/0884-uncommon-words-from-two-sentences/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/AkalyaM07/leetcode/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1221-split-a-string-in-balanced-strings](https://github.com/AkalyaM07/leetcode/tree/main/1221-split-a-string-in-balanced-strings/) | Easy |
 | [1422-maximum-score-after-splitting-a-string](https://github.com/AkalyaM07/leetcode/tree/main/1422-maximum-score-after-splitting-a-string/) | Easy |
@@ -280,6 +282,7 @@
 | ------- | ------- |
 | [0229-majority-element-ii](https://github.com/AkalyaM07/leetcode/tree/main/0229-majority-element-ii/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/AkalyaM07/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0884-uncommon-words-from-two-sentences](https://github.com/AkalyaM07/leetcode/tree/main/0884-uncommon-words-from-two-sentences/) | Easy |
 | [1221-split-a-string-in-balanced-strings](https://github.com/AkalyaM07/leetcode/tree/main/1221-split-a-string-in-balanced-strings/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/AkalyaM07/leetcode/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/AkalyaM07/leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
