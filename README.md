@@ -158,6 +158,7 @@
 | [1684-count-the-number-of-consistent-strings](https://github.com/AkalyaM07/leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1796-second-largest-digit-in-a-string](https://github.com/AkalyaM07/leetcode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/AkalyaM07/leetcode/tree/main/1844-replace-all-digits-with-characters/) | Easy |
+| [1859-sorting-the-sentence](https://github.com/AkalyaM07/leetcode/tree/main/1859-sorting-the-sentence/) | Easy |
 | [1880-check-if-word-equals-summation-of-two-words](https://github.com/AkalyaM07/leetcode/tree/main/1880-check-if-word-equals-summation-of-two-words/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AkalyaM07/leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/AkalyaM07/leetcode/tree/main/1985-find-the-kth-largest-integer-in-the-array/) | Medium |
@@ -373,6 +374,7 @@
 | [0905-sort-array-by-parity](https://github.com/AkalyaM07/leetcode/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0922-sort-array-by-parity-ii](https://github.com/AkalyaM07/leetcode/tree/main/0922-sort-array-by-parity-ii/) | Easy |
 | [1508-range-sum-of-sorted-subarray-sums](https://github.com/AkalyaM07/leetcode/tree/main/1508-range-sum-of-sorted-subarray-sums/) | Medium |
+| [1859-sorting-the-sentence](https://github.com/AkalyaM07/leetcode/tree/main/1859-sorting-the-sentence/) | Easy |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/AkalyaM07/leetcode/tree/main/1985-find-the-kth-largest-integer-in-the-array/) | Medium |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/AkalyaM07/leetcode/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/AkalyaM07/leetcode/tree/main/2160-minimum-sum-of-four-digit-number-after-splitting-digits/) | Easy |
@@ -506,4 +508,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1791-find-center-of-star-graph](https://github.com/AkalyaM07/leetcode/tree/main/1791-find-center-of-star-graph/) | Easy |
+## Bubble Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1859-sorting-the-sentence](https://github.com/AkalyaM07/leetcode/tree/main/1859-sorting-the-sentence/) | Easy |
 <!---LeetCode Topics End-->
