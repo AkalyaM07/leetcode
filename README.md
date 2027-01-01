@@ -60,6 +60,7 @@
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/AkalyaM07/leetcode/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 | [2496-maximum-value-of-a-string-in-an-array](https://github.com/AkalyaM07/leetcode/tree/main/2496-maximum-value-of-a-string-in-an-array/) | Easy |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/AkalyaM07/leetcode/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
+| [2540-minimum-common-value](https://github.com/AkalyaM07/leetcode/tree/main/2540-minimum-common-value/) | Easy |
 | [2678-number-of-senior-citizens](https://github.com/AkalyaM07/leetcode/tree/main/2678-number-of-senior-citizens/) | Easy |
 | [2733-neither-minimum-nor-maximum](https://github.com/AkalyaM07/leetcode/tree/main/2733-neither-minimum-nor-maximum/) | Easy |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/AkalyaM07/leetcode/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
@@ -123,6 +124,7 @@
 | [2404-most-frequent-even-element](https://github.com/AkalyaM07/leetcode/tree/main/2404-most-frequent-even-element/) | Easy |
 | [2418-sort-the-people](https://github.com/AkalyaM07/leetcode/tree/main/2418-sort-the-people/) | Easy |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/AkalyaM07/leetcode/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
+| [2540-minimum-common-value](https://github.com/AkalyaM07/leetcode/tree/main/2540-minimum-common-value/) | Easy |
 | [3005-count-elements-with-maximum-frequency](https://github.com/AkalyaM07/leetcode/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
 | [3046-split-the-array](https://github.com/AkalyaM07/leetcode/tree/main/3046-split-the-array/) | Easy |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/AkalyaM07/leetcode/tree/main/3158-find-the-xor-of-numbers-which-appear-twice/) | Easy |
@@ -231,6 +233,7 @@
 | [2149-rearrange-array-elements-by-sign](https://github.com/AkalyaM07/leetcode/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2161-partition-array-according-to-given-pivot](https://github.com/AkalyaM07/leetcode/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [2396-strictly-palindromic-number](https://github.com/AkalyaM07/leetcode/tree/main/2396-strictly-palindromic-number/) | Medium |
+| [2540-minimum-common-value](https://github.com/AkalyaM07/leetcode/tree/main/2540-minimum-common-value/) | Easy |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/AkalyaM07/leetcode/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/AkalyaM07/leetcode/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
 | [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/AkalyaM07/leetcode/tree/main/3750-minimum-number-of-flips-to-reverse-binary-string/) | Easy |
@@ -418,6 +421,7 @@
 | [0540-single-element-in-a-sorted-array](https://github.com/AkalyaM07/leetcode/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 | [1508-range-sum-of-sorted-subarray-sums](https://github.com/AkalyaM07/leetcode/tree/main/1508-range-sum-of-sorted-subarray-sums/) | Medium |
 | [1539-kth-missing-positive-number](https://github.com/AkalyaM07/leetcode/tree/main/1539-kth-missing-positive-number/) | Easy |
+| [2540-minimum-common-value](https://github.com/AkalyaM07/leetcode/tree/main/2540-minimum-common-value/) | Easy |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/AkalyaM07/leetcode/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 ## Tree
 | Problem Name | Difficulty |
