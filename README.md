@@ -173,6 +173,7 @@
 | [2278-percentage-of-letter-in-string](https://github.com/AkalyaM07/leetcode/tree/main/2278-percentage-of-letter-in-string/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/AkalyaM07/leetcode/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2418-sort-the-people](https://github.com/AkalyaM07/leetcode/tree/main/2418-sort-the-people/) | Easy |
+| [2490-circular-sentence](https://github.com/AkalyaM07/leetcode/tree/main/2490-circular-sentence/) | Easy |
 | [2496-maximum-value-of-a-string-in-an-array](https://github.com/AkalyaM07/leetcode/tree/main/2496-maximum-value-of-a-string-in-an-array/) | Easy |
 | [2678-number-of-senior-citizens](https://github.com/AkalyaM07/leetcode/tree/main/2678-number-of-senior-citizens/) | Easy |
 | [2710-remove-trailing-zeros-from-a-string](https://github.com/AkalyaM07/leetcode/tree/main/2710-remove-trailing-zeros-from-a-string/) | Easy |
