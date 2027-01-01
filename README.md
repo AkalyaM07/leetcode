@@ -412,6 +412,7 @@
 | ------- | ------- |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/AkalyaM07/leetcode/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0162-find-peak-element](https://github.com/AkalyaM07/leetcode/tree/main/0162-find-peak-element/) | Medium |
+| [0278-first-bad-version](https://github.com/AkalyaM07/leetcode/tree/main/0278-first-bad-version/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/AkalyaM07/leetcode/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0540-single-element-in-a-sorted-array](https://github.com/AkalyaM07/leetcode/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 | [1508-range-sum-of-sorted-subarray-sums](https://github.com/AkalyaM07/leetcode/tree/main/1508-range-sum-of-sorted-subarray-sums/) | Medium |
@@ -515,4 +516,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1859-sorting-the-sentence](https://github.com/AkalyaM07/leetcode/tree/main/1859-sorting-the-sentence/) | Easy |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/AkalyaM07/leetcode/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
