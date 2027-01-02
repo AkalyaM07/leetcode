@@ -115,6 +115,7 @@
 | [1748-sum-of-unique-elements](https://github.com/AkalyaM07/leetcode/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [1796-second-largest-digit-in-a-string](https://github.com/AkalyaM07/leetcode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/AkalyaM07/leetcode/tree/main/1897-redistribute-characters-to-make-all-strings-equal/) | Easy |
+| [1935-maximum-number-of-words-you-can-type](https://github.com/AkalyaM07/leetcode/tree/main/1935-maximum-number-of-words-you-can-type/) | Easy |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/AkalyaM07/leetcode/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/AkalyaM07/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2085-count-common-words-with-one-occurrence](https://github.com/AkalyaM07/leetcode/tree/main/2085-count-common-words-with-one-occurrence/) | Easy |
@@ -166,6 +167,7 @@
 | [1859-sorting-the-sentence](https://github.com/AkalyaM07/leetcode/tree/main/1859-sorting-the-sentence/) | Easy |
 | [1880-check-if-word-equals-summation-of-two-words](https://github.com/AkalyaM07/leetcode/tree/main/1880-check-if-word-equals-summation-of-two-words/) | Easy |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/AkalyaM07/leetcode/tree/main/1897-redistribute-characters-to-make-all-strings-equal/) | Easy |
+| [1935-maximum-number-of-words-you-can-type](https://github.com/AkalyaM07/leetcode/tree/main/1935-maximum-number-of-words-you-can-type/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AkalyaM07/leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/AkalyaM07/leetcode/tree/main/1985-find-the-kth-largest-integer-in-the-array/) | Medium |
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/AkalyaM07/leetcode/tree/main/2042-check-if-numbers-are-ascending-in-a-sentence/) | Easy |
