@@ -127,6 +127,7 @@
 | [2540-minimum-common-value](https://github.com/AkalyaM07/leetcode/tree/main/2540-minimum-common-value/) | Easy |
 | [3005-count-elements-with-maximum-frequency](https://github.com/AkalyaM07/leetcode/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
 | [3046-split-the-array](https://github.com/AkalyaM07/leetcode/tree/main/3046-split-the-array/) | Easy |
+| [3146-permutation-difference-between-two-strings](https://github.com/AkalyaM07/leetcode/tree/main/3146-permutation-difference-between-two-strings/) | Easy |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/AkalyaM07/leetcode/tree/main/3158-find-the-xor-of-numbers-which-appear-twice/) | Easy |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/AkalyaM07/leetcode/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/AkalyaM07/leetcode/tree/main/3442-maximum-difference-between-even-and-odd-frequency-i/) | Easy |
@@ -182,6 +183,7 @@
 | [2942-find-words-containing-character](https://github.com/AkalyaM07/leetcode/tree/main/2942-find-words-containing-character/) | Easy |
 | [3019-number-of-changing-keys](https://github.com/AkalyaM07/leetcode/tree/main/3019-number-of-changing-keys/) | Easy |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/AkalyaM07/leetcode/tree/main/3042-count-prefix-and-suffix-pairs-i/) | Easy |
+| [3146-permutation-difference-between-two-strings](https://github.com/AkalyaM07/leetcode/tree/main/3146-permutation-difference-between-two-strings/) | Easy |
 | [3210-find-the-encrypted-string](https://github.com/AkalyaM07/leetcode/tree/main/3210-find-the-encrypted-string/) | Easy |
 | [3280-convert-date-to-binary](https://github.com/AkalyaM07/leetcode/tree/main/3280-convert-date-to-binary/) | Easy |
 | [3340-check-balanced-string](https://github.com/AkalyaM07/leetcode/tree/main/3340-check-balanced-string/) | Easy |
