@@ -187,6 +187,7 @@
 | [3019-number-of-changing-keys](https://github.com/AkalyaM07/leetcode/tree/main/3019-number-of-changing-keys/) | Easy |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/AkalyaM07/leetcode/tree/main/3042-count-prefix-and-suffix-pairs-i/) | Easy |
 | [3146-permutation-difference-between-two-strings](https://github.com/AkalyaM07/leetcode/tree/main/3146-permutation-difference-between-two-strings/) | Easy |
+| [3174-clear-digits](https://github.com/AkalyaM07/leetcode/tree/main/3174-clear-digits/) | Easy |
 | [3210-find-the-encrypted-string](https://github.com/AkalyaM07/leetcode/tree/main/3210-find-the-encrypted-string/) | Easy |
 | [3280-convert-date-to-binary](https://github.com/AkalyaM07/leetcode/tree/main/3280-convert-date-to-binary/) | Easy |
 | [3340-check-balanced-string](https://github.com/AkalyaM07/leetcode/tree/main/3340-check-balanced-string/) | Easy |
@@ -271,6 +272,7 @@
 | [1544-make-the-string-great](https://github.com/AkalyaM07/leetcode/tree/main/1544-make-the-string-great/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/AkalyaM07/leetcode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/AkalyaM07/leetcode/tree/main/2390-removing-stars-from-a-string/) | Medium |
+| [3174-clear-digits](https://github.com/AkalyaM07/leetcode/tree/main/3174-clear-digits/) | Easy |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -298,6 +300,7 @@
 | [2974-minimum-number-game](https://github.com/AkalyaM07/leetcode/tree/main/2974-minimum-number-game/) | Easy |
 | [3028-ant-on-the-boundary](https://github.com/AkalyaM07/leetcode/tree/main/3028-ant-on-the-boundary/) | Easy |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/AkalyaM07/leetcode/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
+| [3174-clear-digits](https://github.com/AkalyaM07/leetcode/tree/main/3174-clear-digits/) | Easy |
 | [3582-generate-tag-for-video-caption](https://github.com/AkalyaM07/leetcode/tree/main/3582-generate-tag-for-video-caption/) | Easy |
 | [3701-compute-alternating-sum](https://github.com/AkalyaM07/leetcode/tree/main/3701-compute-alternating-sum/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/AkalyaM07/leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
